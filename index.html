@@ -161,6 +161,38 @@
 
 
 
+    <!-- MVGA -->
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">Motion Vector Guided Attention</h2>
+        <div class="content has-text-justified">
+          <p>
+          From radar tokens, the motion vector predictor estimates motion vectors mi to construct reference positions and neighborhoods. Motion-guided feature aggregation combines query–key similarity with distance and temporal biases, restricting attention to these neighborhoods to produce motion-aligned tokens.
+          </p>
+        </div>
+        <img src="./static/images/temper_mvga_pipeline.png" height="250%">
+      </div>
+    </div>
+    <!--/ MVGA -->
+
+
+
+    <!-- JVC -->
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">Joint Vote Clustering</h2>
+        <div class="content has-text-justified">
+          <p>
+          Patch and joint encoders process motion-aligned tokens with centers and the local pose, respectively. The local branch scores patch–joint pairs directly; the global branch first modulates their features using context. Pair compatibility and reliability produce scores normalized into local/global probabilities, which gate fuses into weights. Weighted voting and clustering of pelvis candidates estimate root.
+          </p>
+        </div>
+        <img src="./static/images/temper_jvc_pipeline.png" height="250%">
+      </div>
+    </div>
+    <!--/ JVC -->
+
+
+
     <!-- Results: Contact -->
     <div class="columns is-centered has-text-centered">
       <div class="column is-four-fifths">
