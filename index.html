@@ -144,19 +144,6 @@
 <section class="section">
   <div class="container is-max-desktop">
 
-    <!-- Dataset configuration -->
-    <div class="columns is-centered has-text-centered">
-      <div class="column is-four-fifths">
-        <h2 class="title is-3">Dataset Configuration</h2>
-        <div class="content has-text-justified">
-          <p>
-            We utilize 5 datasets with various human-object interactions. All of the datasets contain everyday objects that are frequently interacted on the road by humans.
-          </p>
-        </div>
-        <img src="./static/images/hoil_dataset_configuration.png" style="width:80%;">
-      </div>
-    </div>
-    <!--/ Dataset configuration -->
 
     <!-- Model Architecture -->
     <div class="columns is-centered has-text-centered">
@@ -167,7 +154,7 @@
             Given an input point cloud, we first embed it into input features and encode them using a multi-stage encoder with CPPool. The encoded features are then progressively decoded through a multi-stage decoder to produce the final decoder features. At each decoding stage, keypoint queries are iteratively updated via multi-stage keypoint decoder with decoder features. Lastly, HOIL predicts point-level segmentation and contact from the final decoder feature, and 3D keypoint coordinates and keypoint-level contact from keypoint queries.
           </p>
         </div>
-        <img src="./static/images/hoil_overall_pipeline.png" height="250%">
+        <img src="./static/images/temper_overall_pipeline.png" height="250%">
       </div>
     </div>
     <!--/ Model Architecture -->
